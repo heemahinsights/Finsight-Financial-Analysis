@@ -8,9 +8,13 @@
 
 • [Project Objectives](#project-objectives)
 
+• [Data Source](#data-source)
+
 • [Data Cleaning](#data-cleaning)
 
 • [Data Modeling](#data-modeling)
+
+• [DAX Measures](#dax-measures)
 
 • [Analysis and Dashboard Development](#analysis-and-dashboard-development)
 
@@ -46,6 +50,10 @@ Management required an interactive financial reporting solution to understand th
 
 •	Develop actionable recommendations for management.
 
+### Data Source
+
+The analysis uses a financial transactions dataset for FinSight Distribution & Consumer Products Ltd., covering the 2024 and 2025 financial years.
+
 ### Data Cleaning
 
 Data preparation was carried out using Power Query.
@@ -79,6 +87,30 @@ A relational data model was developed using:
 •	DateTable
 
 The model uses one-to-many relationships between the dimension tables and the financial transaction fact table.
+
+### DAX Measures
+
+DAX was used to calculate key financial metrics, including:
+
+•	Total Revenue
+	
+•	Total Cost of Sales
+	
+•	Gross Profit
+	
+•	Operating Expenses
+	
+•	Other Expenses
+	
+•	Other Income
+	
+•	Operating Profit
+	
+•	Final Net Profit/Loss
+	
+•	Gross Profit Margin
+	
+•	Net Profit Margin
 
 ### Analysis and Dashboard Development
 
