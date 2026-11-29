@@ -112,6 +112,9 @@ DAX was used to calculate key financial metrics, including:
 	
 •	Net Profit Margin
 
+<img width="1293" height="688" alt="image" src="https://github.com/user-attachments/assets/47563e7c-558c-4ff5-9398-a27150255509" />
+
+
 ### Analysis and Dashboard Development
 
 Microsoft Power BI was used to develop interactive financial reports covering:
