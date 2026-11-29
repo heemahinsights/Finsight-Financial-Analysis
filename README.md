@@ -1,5 +1,27 @@
 # FinSight Financial Performance Analysis (2024–2025)
 
+##Table of Contents
+
+• [Project Overview](#project-overview)
+
+• [Business Problem](#business-problem)
+
+• [Project Objectives](#project-objectives)
+
+• [Data Cleaning](#data-cleaning)
+
+• [Data Modeling](#data-modeling)
+
+• [Analysis and Dashboard Development](#analysis-and-dashboard-development)
+
+• [key Findings](#key-findings)
+
+• [Strategic Recommendations](#strategic-recommendations)
+
+• [Limitations](#limitations)
+
+• [Tools Used](#tools-used)
+
 ### Project Overview
 
 This project analyses the financial performance of FinSight Distribution & Consumer Products Ltd. between 2024 and 2025 using Microsoft Power BI.
@@ -24,7 +46,7 @@ Management required an interactive financial reporting solution to understand th
 
 •	Develop actionable recommendations for management.
 
-### Data Cleaning and Transformation
+### Data Cleaning
 
 Data preparation was carried out using Power Query.
 
@@ -40,7 +62,7 @@ Key activities included:
 
 •	Creating a date table for time-based reporting.
 
-### Data Modelling
+### Data Modeling 
 
 A relational data model was developed using:
 	
