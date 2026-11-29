@@ -1,6 +1,6 @@
 # FinSight Financial Performance Analysis (2024–2025)
 
-##Table of Contents
+## Table of Contents
 
 • [Project Overview](#project-overview)
 
