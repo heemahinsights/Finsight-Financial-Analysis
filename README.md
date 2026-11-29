@@ -16,7 +16,7 @@
 
 • [DAX Measures](#dax-measures)
 
-• [Analysis and Dashboard Development](#analysis-and-dashboard-development)
+• [Dashboard Overview ](#dashboard-overview)
 
 • [key Findings](#key-findings)
 
@@ -112,28 +112,45 @@ DAX was used to calculate key financial metrics, including:
 	
 •	Net Profit Margin
 
-<img width="1293" height="688" alt="image" src="https://github.com/user-attachments/assets/47563e7c-558c-4ff5-9398-a27150255509" />
+### Dashboard Overview
 
+The Power BI report consists of six interactive dashboard pages designed to provide insights into the financial performance of FinSight Distribution & Consumer Products Ltd. between 2024 and 2025.
 
-### Analysis and Dashboard Development
+#### Executive Dashboard
 
-Microsoft Power BI was used to develop interactive financial reports covering:
-	
-  1.	Executive Financial Performance Dashboard
-	
-  2.	Branch Financial Performance Analysis
-	
-  3.	Department Financial Performance Analysis
-	
-  4.	Standardised Profit and Loss Statement
-	
-  5.	Profit and Loss Summary
-	
-  6.	Operating Expenses Analysis
-	
-  7.	Cost of Sales Analysis
+Provides a high-level overview of the company’s financial performance, highlighting key financial indicators and year-on-year comparisons.
 
-The reports provide financial comparisons, expense breakdowns, performance indicators and time-based analysis.
+<img width="1293" height="688" alt="image" src="https://github.com/user-attachments/assets/ebe9a28a-7116-405b-b9a5-dc6fdeba38d1" />
+
+#### Profit & Loss Summary
+
+Presents a summarized view of the company’s income and expenses, showing how revenue, cost of sales and operating expenses affect overall profitability.
+
+<img width="1261" height="673" alt="image" src="https://github.com/user-attachments/assets/f83b3e88-6b46-4980-ac82-09b18a8d2d6a" />
+
+#### Branch Analysis
+
+Examines financial performance across the company’s branches, allowing comparisons of revenue, expenses and profitability.
+
+<img width="1300" height="685" alt="image" src="https://github.com/user-attachments/assets/25275feb-c514-425e-8270-b8000368f6a1" />
+
+#### Department Analysis
+
+Evaluates financial performance across departments, providing insights into departmental revenue, gross profit, operating expenses and net profit or loss.
+
+<img width="1246" height="678" alt="image" src="https://github.com/user-attachments/assets/50972cb3-92f7-4d82-b9cf-937f9ef9d4d8" />
+
+#### Operating Analysis
+
+Highlights the top five operating expense categories, comparing their financial impact across 2024 and 2025 to identify the major drivers of operating costs.
+
+<img width="1254" height="679" alt="image" src="https://github.com/user-attachments/assets/3e99e037-7a8c-4014-a3e6-b40bfe0aae9b" />
+
+#### Cost of Sales Analysis
+
+Presents the top five cost of sales categories, showing their contributions to total cost of sales and helping identify the major cost drivers between 2024 and 2025.
+
+<img width="1264" height="687" alt="image" src="https://github.com/user-attachments/assets/8eafa67a-2d65-4b04-a06b-a371f429da1d" />
 
 ### Key Findings
 
