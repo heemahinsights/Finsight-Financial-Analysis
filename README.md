@@ -120,7 +120,7 @@ The Power BI report consists of six interactive dashboard pages designed to prov
 
 Provides a high-level overview of the company’s financial performance, highlighting key financial indicators and year-on-year comparisons.
 
-![Executive Dashboard](01_Executive_Dashboard.JPG)
+![Executive Dashboard](<01_Executive _Dashboard.JPG>)
 
 #### Profit & Loss Summary
 
@@ -145,7 +145,7 @@ Evaluates financial performance across departments, providing insights into depa
 
 Highlights the top five operating expense categories, comparing their financial impact across 2024 and 2025 to identify the major drivers of operating costs.
 
-![Operating Expenses Analysis](05_Operating_Expenses_Analysis.jpg)
+![Operating Expenses Analysis](<05_Operating_Expenses _Analysis.jpg>)
 
 #### Cost of Sales Analysis
 
