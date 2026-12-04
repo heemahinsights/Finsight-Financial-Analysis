@@ -132,7 +132,10 @@ Presents a summarized view of the company’s income and expenses, showing how r
 
 Examines financial performance across the company’s branches, allowing comparisons of revenue, expenses and profitability.
 
-<img width="1300" height="685" alt="image" src="https://github.com/user-attachments/assets/25275feb-c514-425e-8270-b8000368f6a1" />
+
+### Branch Analysis
+![Branch Analysis](Screenshots/03_Branch_Analysis.png)
+
 
 #### Department Analysis
 
